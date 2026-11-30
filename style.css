@@ -18,6 +18,78 @@ a:hover{text-decoration:underline}
 section{padding-top:36px}
 h2{margin:0 0 17px;font-size:23px;line-height:1.25;color:var(--accent);letter-spacing:-.012em}
 .section-rule{height:1px;background:var(--line);margin-bottom:22px}
+.publication {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 26px;
+  align-items: start;
+}
+.publication-figure {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+}
+.publication-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.publication-text h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+.publication-authors,
+.publication-venue {
+  margin: 0 0 5px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.publication-venue {
+  color: var(--muted);
+}
+.publication-resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+.publication-resources summary {
+  color: var(--link);
+  cursor: pointer;
+}
+.publication-resources summary:hover {
+  text-decoration: underline;
+}
+.publication-resources details[open] {
+  flex: 1 0 100%;
+  min-width: 0;
+}
+.publication-resources p,
+.publication-resources pre {
+  margin: 5px 0 0;
+}
+.publication-resources pre {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--soft);
+  font-size: 13px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .publication {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .publication-figure {
+    max-width: 420px;
+  }
+}
 .edu-row,.timeline-row{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:start;padding:13px 0}
 .date{color:var(--muted);font-size:14px;white-space:nowrap;padding-top:2px}
 .item-title{font-size:17px;font-weight:680;color:#20242a}
