@@ -14,7 +14,7 @@ h3 a { text-decoration: none }
 a:hover,summary:hover { text-decoration: underline; color: #053a52 }
 :focus-visible { outline: 3px solid #a54808; outline-offset: 4px }
 nav,.links,.row { display: flex; flex-wrap: wrap; gap: 5px 24px }
-nav { margin-top: 19px; align-items: center; justify-content: center; gap: .25em; color: #000 }
+nav { margin-top: 19px; align-items: center; justify-content: flex-start; gap: .25em; color: #000 }
 nav a { color: #1772d0; text-decoration: none }
 ul { display: grid; grid-template-columns: 1fr 1fr; margin: 0; padding-left: 21px; gap: 5px 24px }
 li::marker { color: #476c82 }
