@@ -6,7 +6,7 @@
 <title>Feihan Huang | Guangzhou University of Software</title>
 <meta name="description" content="Feihan Huang, a Software Engineering undergraduate at Guangzhou University of Software interested in machine learning systems and large language models. Projects, publications, and CV.">
 <link rel="canonical" href="https://feihanhuang.com/">
-<link rel="stylesheet" href="/style.css?v=6ff10eaf">
+<link rel="stylesheet" href="/style.css?v=8286e021">
 </head>
 <body>
 <main>
@@ -31,12 +31,18 @@
 <section id="projects">
 <h2>Selected Projects</h2>
 <h3><a href="https://github.com/feihanhuang/MiniInference">MiniInference: KV Cache Strategies and LLM Inference Benchmarking on Apple Silicon</a></h3>
+<p class="project-links">
+<a href="https://github.com/feihanhuang/MiniInference/tree/main/minillm">Source Code</a>
+<span aria-hidden="true">|</span>
+<a href="https://github.com/feihanhuang/MiniInference/blob/main/REPORT.md">Technical Report</a>
+<span aria-hidden="true">|</span>
+<a href="https://github.com/feihanhuang/MiniInference/tree/main/results/study">Experimental Results</a>
+</p>
 <p>This project implements a <strong>decoder-only Transformer from scratch in PyTorch</strong> and investigates the performance trade-offs of three KV cache management strategies (<strong>dynamic, static, and growing</strong>) on Apple Silicon. It measures decoding latency, logical cache capacity, and the amount of cached data copied as the sequence grows.</p>
 <p>Experiments on Apple M5 using a 5.5M-parameter decoder demonstrate a <strong>6.53–8.22× decoding speedup</strong> over full-prefix recomputation at a prompt length of 1,024 tokens across two independent runs. The growing cache <strong>reduces logical historical KV data copying by 97.1%</strong> compared with the dynamic cache at 256 prompt tokens and 32 decoding steps, although <strong>lower copying costs do not consistently translate into lower latency</strong>. All experiments use small, randomly initialized Transformers and synthetic inputs.</p>
-<div class="links"><a href="https://github.com/feihanhuang/MiniInference">GitHub</a><a href="https://github.com/feihanhuang/MiniInference/blob/main/REPORT.md">Technical report</a></div>
 <figure>
 <a href="/images/replication.png"><img src="/images/replication.png" width="3600" height="1380" alt="Median decoding time for three KV cache policies at five prompt lengths. At 1,024 tokens, Growing went from fastest to slowest among the cached policies."></a>
-<figcaption>Decoding latency in milliseconds per batch step by prompt length. Points show medians and bars show median absolute deviations over 10 trials per run. These measurements exclude prefill. <a href="https://github.com/feihanhuang/MiniInference/blob/main/docs/replication.md">MiniInference data and methods</a></figcaption>
+<figcaption>Decoding latency in milliseconds per batch step by prompt length. Points show medians and bars show median absolute deviations over 10 trials per run. These measurements exclude prefill.</figcaption>
 </figure>
 </section>
 <section id="publications">
