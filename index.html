@@ -31,7 +31,6 @@
 <h3><a href="https://github.com/feihanhuang/MiniInference">MiniInference: KV Cache Strategies and LLM Inference Benchmarking on Apple Silicon</a></h3>
 <p>This AI-assisted study compares dynamic, static, and growing KV caches in a PyTorch decoder-only Transformer on Apple M5. It measures decoding latency, logical cache capacity, and the amount of cached data copied as the sequence grows.</p>
 <p>With a 5.5M-parameter decoder, a 1,024-token prompt, batch size 1, and 32 decode steps, caching sped up decoding by 6.53–7.51× in the first run and 7.13–8.22× in the second compared with full-prefix recomputation. Both runs used synthetic token IDs and random, untrained weights in FP32. The fastest cache policy varied between runs.</p>
-<p>AI coding tools assisted with implementation, experimentation, and documentation.</p>
 <div class="links"><a href="https://github.com/feihanhuang/MiniInference">GitHub</a><a href="https://github.com/feihanhuang/MiniInference/blob/main/REPORT.md">Technical report</a></div>
 <figure>
 <a href="/images/replication.png"><img src="/images/replication.png" width="3600" height="1380" alt="Median decoding time for three KV cache policies at five prompt lengths. At 1,024 tokens, Growing went from fastest to slowest among the cached policies."></a>
