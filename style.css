@@ -6,7 +6,14 @@ img { display: block; width: 100%; height: auto }
 .portrait { border-radius: 4px }
 h1,h2 { font: 500 2.6rem/1.2 Georgia, serif; color: #172e43; margin: 0 0 18px }
 h1 span { font-size: .56em; white-space: nowrap; vertical-align: .13em }
-h2 { font-size: 1.75rem; margin: 42px 0 17px; padding-bottom: 8px; border-bottom: 1px solid #c7d3da }
+main > section::before {
+ content: "";
+ display: block;
+ height: 1px;
+ margin: clamp(24px, 3vw, 32px) 0 clamp(18px, 2.3vw, 24px);
+ background: linear-gradient(to right, transparent, #404040 50%, transparent);
+}
+h2 { font-size: 1.75rem; margin: 0 0 20px }
 h3 { font-size: 1.13rem; line-height: 1.42; margin: 0 }
 p { margin: .58em 0 }
 a,.paper-links button { color: #1772d0; text-underline-offset: .2em }
@@ -41,7 +48,7 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem }
  header,.paper,ul { grid-template-columns: 1fr; gap: 12px }
  .portrait { grid-row: 1; width: 132px; margin: 0 auto 6px }
  h1 { text-align: center; font-size: clamp(1.53rem,7.5vw,2.2rem) }
- h2 { margin-top: 32px; font-size: 1.53rem }
+ h2 { font-size: 1.53rem }
  ul { gap: 4px }
  .paper img { max-width: 420px; margin: auto }
  nav a,.paper-links button,.paper-links a,.paper-links span { padding-block: 8px }
