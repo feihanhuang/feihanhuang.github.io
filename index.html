@@ -1,46 +1,55 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="Feihan Huang（黄飞涵）的个人学术主页。">
-<meta name="author" content="Feihan Huang">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; media-src 'none'; manifest-src 'none'; upgrade-insecure-requests">
-<title>Feihan Huang | 黄飞涵</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feihan Huang | Guangzhou University of Software</title>
+<meta name="description" content="Feihan Huang, a Software Engineering undergraduate at Guangzhou University of Software interested in machine learning systems and large language models. Projects, publications, and CV.">
+<link rel="canonical" href="https://feihanhuang.com/">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main class="page">
-<header class="top">
-<h1 class="name">Feihan Huang <span class="cn-name">「黄飞涵」</span></h1>
-<p class="headline">广州软件学院 · 软件工程 · 本科二年级</p>
-<p class="intro">目前就读于广州软件学院软件工程专业，关注人工智能、深度学习与软件系统实践。在课程学习之外，我持续参与算法竞赛、数学建模、AI 应用与工程项目，并重视从模型、代码到系统联调的完整实现过程。</p>
-<div class="contact">
-<div><strong>Email：</strong>feihanhuang01@gmail.com</div>
-<div><strong>GitHub：</strong><a href="https://github.com/feihanhuang" target="_blank" rel="noopener noreferrer">feihanhuang</a></div>
+<main>
+<header>
+<div>
+<h1>Feihan Huang <span lang="zh-Hans">「黄飞涵」</span></h1>
+<p>I am a second-year undergraduate student majoring in Software Engineering (AI and Large Language Models Track) at Guangzhou University of Software.</p>
+<p>My research interests primarily lie in machine learning systems and large language models. I am also interested in machine learning compilers and LLM agents.</p>
+<p>I am currently seeking research internship opportunities for January–February&nbsp;2027.</p>
+<nav aria-label="Contact and CV"><a href="mailto:feihanhuang01@gmail.com">Email</a>
+<a href="https://github.com/feihanhuang">GitHub</a>
+<a href="/cv/Feihan_Huang_CV.pdf">CV (PDF)</a></nav>
 </div>
-<nav class="nav" aria-label="页面导航">
-<a href="#publications">论文发表</a><a href="#education">教育背景</a><a href="#coursework">课程与技能</a><a href="#competitions">比赛经历</a><a href="#projects">项目经历</a>
-<a href="/cet6/">六级</a>
-</nav>
+<img class="portrait" src="/images/portrait.webp" alt="Feihan Huang" width="720" height="960">
 </header>
-
-<section id="publications" aria-labelledby="publications-heading">
-  <h2 id="publications-heading" lang="en">Publications</h2>
-  <div class="section-rule"></div>
-  <article class="publication" lang="en" aria-labelledby="plm-survey-title">
-    <a class="publication-figure" href="/images/plm-survey-bibm-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the full-size survey overview figure">
-      <img src="/images/plm-survey-bibm-2026.webp" width="1185" height="602" alt="Survey overview connecting protein language models, discovery tasks, and the evidence needed to evaluate their claims.">
-    </a>
-    <div class="publication-text">
-      <h3 id="plm-survey-title"><a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf">From Protein Language Models to Biological Discovery: A Critical Survey of Evidence and Evaluation</a></h3>
-      <p class="publication-authors">Hua Zheng, <strong>Feihan Huang</strong>, Cheng Wen, Muhammad Sadiq, Mohammad Sultan Mahmud, Kuanishbay Sadatdiynov, and Eman Aldhahri</p>
-      <p class="publication-venue">IEEE BIBM 2026 Workshop</p>
-      <div class="publication-resources">
-        <a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf">PDF</a>
-        <a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">Workshop program</a>
-        <details name="plm-survey-details">
+<section id="interests">
+<h2>Research Interests</h2>
+<ul><li>Machine Learning Systems (MLSys)</li><li>Large Language Models (LLMs)</li><li>Machine Learning Compilers</li><li>LLM Agents</li></ul>
+</section>
+<section id="projects">
+<h2>Selected Projects</h2>
+<h3><a href="https://github.com/feihanhuang/MiniInference">MiniInference: KV Cache Strategies and LLM Inference Benchmarking on Apple Silicon</a></h3>
+<p>This AI-assisted study compares dynamic, static, and growing KV caches in a PyTorch decoder-only Transformer on Apple M5. It measures decoding latency, logical cache capacity, and the amount of cached data copied as the sequence grows.</p>
+<p>With a 5.5M-parameter decoder, a 1,024-token prompt, batch size 1, and 32 decode steps, caching sped up decoding by 6.53–7.51× in the first run and 7.13–8.22× in the second compared with full-prefix recomputation. Both runs used synthetic token IDs and random, untrained weights in FP32. The fastest cache policy varied between runs.</p>
+<p>AI coding tools assisted with implementation, experimentation, and documentation.</p>
+<div class="links"><a href="https://github.com/feihanhuang/MiniInference">GitHub</a><a href="https://github.com/feihanhuang/MiniInference/blob/main/REPORT.md">Technical report</a></div>
+<figure>
+<a href="/images/replication.png"><img src="/images/replication.png" width="3600" height="1380" alt="Median decoding time for three KV cache policies at five prompt lengths. At 1,024 tokens, Growing went from fastest to slowest among the cached policies."></a>
+<figcaption>Decoding latency in milliseconds per batch step by prompt length. Points show medians and bars show median absolute deviations over 10 trials per run. These measurements exclude prefill. <a href="https://github.com/feihanhuang/MiniInference/blob/main/docs/replication.md">MiniInference data and methods</a></figcaption>
+</figure>
+</section>
+<section id="publications">
+<h2>Publications</h2>
+<div class="paper">
+<a href="/images/plm-survey-bibm-2026.webp"><img src="/images/plm-survey-bibm-2026.webp" width="1185" height="602" alt="Survey overview connecting protein language models, discovery tasks, and evidence for evaluating claims."></a>
+<div>
+<h3><a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">From Protein Language Models to Biological Discovery: A Critical Survey of Evidence and Evaluation</a></h3>
+<p>Hua Zheng, <strong>Feihan Huang</strong>, Cheng Wen, Muhammad Sadiq, Mohammad Sultan Mahmud, Kuanishbay Sadatdiynov, and Eman Aldhahri</p>
+<p><em>IEEE BIBM 2026 Workshop</em> (listed in the official program)</p>
+<div class="links"><a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">Workshop program</a><a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf">Workshop PDF (access may be restricted)</a></div>
+</div>
+</div>
+<details name="plm-survey-details">
           <summary>Abstract</summary>
           <p>The survey examines eight published cases and two comparisons across pattern discovery, functional prediction, and protein design. It connects each scientific claim to the evidence that supports it, with particular attention to the information a model uses, the conditions under which it is evaluated, and what experimental results can establish.</p>
         </details>
@@ -49,65 +58,26 @@
           <pre><code>@inproceedings{zheng2026protein,
   title = {From Protein Language Models to Biological Discovery: A Critical Survey of Evidence and Evaluation},
   author = {Zheng, Hua and Huang, Feihan and Wen, Cheng and Sadiq, Muhammad and Mahmud, Mohammad Sultan and Sadatdiynov, Kuanishbay and Aldhahri, Eman},
-  booktitle = {2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
+  booktitle = {2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM) Workshops},
   year = {2026},
   pages = {9440--9447},
   publisher = {IEEE},
   url = {https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf}
 }</code></pre>
         </details>
-      </div>
-    </div>
-  </article>
 </section>
-
-<section id="education"><h2>教育背景</h2><div class="section-rule"></div>
-<div class="edu-row"><div class="date">2025.09 — 2029.06</div><div>
-<div class="item-title">广州软件学院</div><div class="item-subtitle">软件工程 · 本科</div><div class="item-desc">目前本科大二在读。</div>
-<div class="stats"><div class="stat"><div class="stat-label">GPA</div><div class="stat-value">3.8 / 5.0</div></div><div class="stat"><div class="stat-label">专业排名</div><div class="stat-value">2 / 150</div></div></div>
-</div></div></section>
-
-<section id="coursework"><h2>课程与技能</h2><div class="section-rule"></div>
-<div class="two-col"><div><div class="item-title subhead-gap">课程与成绩</div><div class="score-list">
-<div class="score-row"><span>高等数学 I</span><span class="score">满分</span></div>
-<div class="score-row"><span>高等数学 II</span><span class="score">满分</span></div>
-<div class="score-row"><span>计算机与人工智能导论</span><span class="score">96</span></div>
-<div class="score-row"><span>C 语言</span><span class="score">91</span></div>
-</div><div class="item-title subhead-spaced">主修课程</div><ul class="clean-list"><li>数据结构与算法</li><li>深度学习</li><li>生成式人工智能</li></ul></div>
-<div><div class="item-title subhead-gap">专业技能</div><ul class="clean-list"><li>英语：CET-4</li><li>编程：Python、C++</li><li>AI 辅助开发：Vibe Coding</li></ul></div></div></section>
-
-<section id="competitions"><h2>比赛经历</h2><div class="section-rule"></div>
-<div class="timeline-row"><div class="date">2026.09</div><div class="item-title">全国大学生数学建模竞赛</div></div>
-<div class="timeline-row"><div class="date">2026.09</div><div class="item-title">ICPC Asia EC 网络预选赛</div></div>
-<div class="timeline-row"><div class="date">2026.05</div><div class="item-title">“御网杯”网络安全大赛</div></div>
-<div class="timeline-row"><div class="date">2025.11</div><div class="item-title">华为 ICT 大赛（昇腾 AI 赛道）</div></div>
+<section id="education">
+<h2>Education</h2>
+<div class="row"><h3>Guangzhou University of Software</h3><span>Sep 2025 – Jun 2029 (Expected)</span></div>
+<p>Undergraduate in Software Engineering (AI and Large Language Models Track)</p>
+<p>GPA: 3.80/5.00 &nbsp;·&nbsp; Weighted Average: 88/100<br>First-year academic rank: 2/150 in Cyberspace Security (2025–2026)</p>
+<p>Selected coursework: Calculus I &amp; II (completed, 100/100 each)</p>
 </section>
-
-<section id="projects"><h2>项目经历</h2><div class="section-rule"></div>
-<article class="project"><div class="project-head"><div class="date">2026.07 — 2026.09</div><div>
-<div class="project-title"><a href="https://github.com/feihanhuang/campus-waste-classification-system" target="_blank" rel="noopener noreferrer">智分校园——基于深度学习的校园垃圾智能分类与投放校验系统</a></div>
-<p class="project-desc">作为项目负责人，统筹轻量化视觉识别模型、前后端、SQLite 数据库与智能垃圾桶硬件联调，实现校园垃圾四分类识别、投放正确性校验、红外满载检测，以及识别记录与设备状态管理。</p>
-<span class="tag">Deep Learning</span><span class="tag">SQLite</span><span class="tag">System Integration</span>
-</div></div></article>
-
-<article class="project"><div class="project-head"><div class="date">2026.06</div><div>
-<div class="project-title"><a href="https://github.com/feihanhuang/plane-war-pro" target="_blank" rel="noopener noreferrer">基于 Python 与 Pygame 的多关卡飞机大战游戏系统设计与实现</a></div>
-<p class="project-desc">独立使用 Python/Pygame 设计并实现多关卡飞机大战游戏，采用面向对象与模块化架构完成玩家、敌机、Boss、子弹、道具、碰撞检测、关卡递进及最高分存档等核心功能。</p>
-<span class="tag">Python</span><span class="tag">Pygame</span><span class="tag">OOP</span>
-</div></div></article>
-
-<article class="project"><div class="project-head"><div class="date">2026.03</div><div>
-<div class="project-title">泰迪工作室数据挖掘项目</div><p class="project-desc">完成基于运营商用户数据的 5G 套餐潜在客户识别，涵盖数据清洗、特征工程、集成学习建模与交叉验证优化，并形成潜在客户筛选及营销策略建议。</p>
-<span class="tag">Data Mining</span><span class="tag">Feature Engineering</span><span class="tag">Ensemble Learning</span>
-</div></div></article>
-
-<article class="project"><div class="project-head"><div class="date">2025.11</div><div>
-<div class="project-title">百度飞桨高质量语料项目</div><p class="project-desc">面向上海话影视语料，完成字幕与对应音频片段的提取、切分及毫秒级时间戳对齐，构建高质量方言语音—文本配对数据。</p>
-<span class="tag">PaddlePaddle</span><span class="tag">Speech-Text Data</span><span class="tag">Data Processing</span>
-</div></div></article>
+<section id="honors">
+<h2>Honors &amp; Awards</h2>
+<div class="row"><h3>Academic Excellence Award</h3><span>Fall 2025</span></div>
+<p>Guangzhou University of Software<br>Ranked first in both my class and the Cyberspace Security major by semester GPA.</p>
 </section>
-
-<footer class="footer">© 2026 Feihan Huang · Powered by GitHub Pages</footer>
 </main>
 </body>
 </html>
