@@ -40,9 +40,9 @@
 <a href="https://github.com/feihanhuang/MiniInference/tree/main/results/study">Experimental Results</a>
 </p>
 <p>This project implements a <strong>decoder-only Transformer from scratch in PyTorch</strong> and investigates the performance trade-offs of three KV cache management strategies (<strong>dynamic, static, and growing</strong>) on Apple Silicon. It measures decoding latency, logical cache capacity, and the amount of cached data copied as the sequence grows.</p>
-<p>Experiments on Apple M5 using a 5.5M-parameter decoder demonstrate a <strong>6.53–8.22× decoding speedup</strong> over full-prefix recomputation at a prompt length of 1,024 tokens across two independent runs. The growing cache <strong>reduces logical historical KV data copying by 97.1%</strong> compared with the dynamic cache at 256 prompt tokens and 32 decoding steps, although <strong>lower copying costs do not consistently translate into lower latency</strong>. All experiments use small, randomly initialized Transformers and synthetic inputs.</p>
+<p>Experiments on Apple M5 using a 5.5M-parameter decoder demonstrate a <strong>6.53–8.22× decoding speedup</strong> over full-prefix recomputation at a prompt length of 1,024 tokens across two experimental runs. The growing cache <strong>reduces logical historical KV data copying by 97.1%</strong> compared with the dynamic cache at 256 prompt tokens and 32 decoding steps, although <strong>lower copying costs do not consistently translate into lower latency</strong>. All experiments use small, randomly initialized Transformers and synthetic inputs.</p>
 <figure>
-<a href="/images/replication.png"><img src="/images/replication.png" width="3600" height="1380" alt="Median decoding time for three KV cache policies at five prompt lengths. At 1,024 tokens, Growing went from fastest to slowest among the cached policies."></a>
+<a href="/images/replication.png"><img src="/images/replication.png" width="3600" height="1380" alt="Median decoding time for three KV cache policies at six prompt lengths. At 1,024 tokens, Growing went from fastest to slowest among the cached policies."></a>
 <figcaption>Decoding latency in milliseconds per batch step by prompt length. Points show medians and bars show median absolute deviations over 10 trials per run. These measurements exclude prefill.</figcaption>
 </figure>
 </section>
@@ -94,7 +94,7 @@ for (const button of controls) {
 <div class="row"><span>Sep 2025 – Jun 2029 (Expected)</span></div>
 <p>Undergraduate in Software Engineering (AI and Large Language Models Track)</p>
 <p>GPA: <strong>3.80/5.00</strong> &nbsp;·&nbsp; Weighted Average: <strong>88/100</strong></p>
-<p>First-year academic rank: <strong>2/150 (Top 1.33%)</strong> in Cyberspace Security (2025–2026)</p>
+<p>First-year academic rank: <strong>2/150 (Top 1.3%)</strong> in Cyberspace Security (2025–2026)</p>
 <p>Selected coursework: Calculus I &amp; II (<strong>100/100 each</strong>)</p>
 </section>
 <section id="honors">
