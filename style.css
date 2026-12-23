@@ -9,9 +9,9 @@ h1 span { font-size: .56em; white-space: nowrap; vertical-align: .13em }
 h2 { font-size: 1.75rem; margin: 42px 0 17px; padding-bottom: 8px; border-bottom: 1px solid #c7d3da }
 h3 { font-size: 1.13rem; line-height: 1.42; margin: 0 }
 p { margin: .58em 0 }
-a,summary { color: #1772d0; text-underline-offset: .2em }
+a,.paper-links button { color: #1772d0; text-underline-offset: .2em }
 h3 a { text-decoration: none }
-a:hover,summary:hover { text-decoration: underline }
+a:hover,.paper-links button:hover { text-decoration: underline }
 :focus-visible { outline: 3px solid #a54808; outline-offset: 4px }
 nav,.links,.row { display: flex; flex-wrap: wrap; gap: 5px 24px }
 nav { margin-top: 19px; align-items: center; justify-content: flex-start; gap: .25em; color: #000 }
@@ -30,7 +30,10 @@ figcaption,.row span { font-size: .94rem; color: #49596a }
 figcaption { margin-top: 9px }
 .paper { grid-template-columns: 31% 1fr; gap: 4%; margin-bottom: 14px }
 .paper p,.links { font-size: 1rem }
-summary { cursor: pointer; padding: 5px 0; width: fit-content }
+.paper-links { display: flex; align-items: center; gap: .45em; font-size: 1rem; flex-wrap: wrap }
+.paper-links a { text-decoration: none }
+.paper-links button { background: none; border: 0; font: inherit; padding: 0; cursor: pointer }
+.paper-links button[aria-expanded="true"] { text-decoration: underline }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem }
 .row { justify-content: space-between; align-items: baseline }
 @media (max-width: 740px) {
@@ -41,5 +44,6 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem }
  h2 { margin-top: 32px; font-size: 1.53rem }
  ul { gap: 4px }
  .paper img { max-width: 420px; margin: auto }
- nav a,summary { padding-block: 8px }
+ nav a,.paper-links button,.paper-links a,.paper-links span { padding-block: 8px }
 }
+@media (max-width: 360px) { .paper-links { gap: .3em; font-size: .94rem } }

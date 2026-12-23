@@ -6,7 +6,7 @@
 <title>Feihan Huang | Guangzhou University of Software</title>
 <meta name="description" content="Feihan Huang, a Software Engineering undergraduate at Guangzhou University of Software interested in machine learning systems and large language models. Projects, publications, and CV.">
 <link rel="canonical" href="https://feihanhuang.com/">
-<link rel="stylesheet" href="/style.css?v=8286e021">
+<link rel="stylesheet" href="/style.css?v=b3dbc3c3">
 </head>
 <body>
 <main>
@@ -52,17 +52,20 @@
 <div>
 <h3><a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">From Protein Language Models to Biological Discovery: A Critical Survey of Evidence and Evaluation</a></h3>
 <p>Hua Zheng, <strong>Feihan Huang</strong>, Cheng Wen, Muhammad Sadiq, Mohammad Sultan Mahmud, Kuanishbay Sadatdiynov, and Eman Aldhahri</p>
-<p><em>IEEE BIBM 2026 Workshop</em> (listed in the official program)</p>
-<div class="links"><a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">Workshop program</a><a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf">Workshop PDF (access may be restricted)</a></div>
+<p><em>IEEE BIBM 2026 Workshop</em></p>
+<div class="paper-links">
+<a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Workshop_Program_Full.html#ws39">program</a>
+<span aria-hidden="true">|</span>
+<a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf">pdf</a>
+<span aria-hidden="true">|</span>
+<button type="button" aria-expanded="false" aria-controls="abstract">abstract</button>
+<span aria-hidden="true">|</span>
+<button type="button" aria-expanded="false" aria-controls="bibtex">bibtex</button>
 </div>
 </div>
-<details name="plm-survey-details">
-          <summary>Abstract</summary>
-          <p>The survey examines eight published cases and two comparisons across pattern discovery, functional prediction, and protein design. It connects each scientific claim to the evidence that supports it, with particular attention to the information a model uses, the conditions under which it is evaluated, and what experimental results can establish.</p>
-        </details>
-        <details name="plm-survey-details">
-          <summary>BibTeX</summary>
-          <pre><code>@inproceedings{zheng2026protein,
+</div>
+<div hidden id="abstract"><p>The survey examines eight published cases and two comparisons across pattern discovery, functional prediction, and protein design. It connects each scientific claim to the evidence that supports it, with particular attention to the information a model uses, the conditions under which it is evaluated, and what experimental results can establish.</p></div>
+<div hidden id="bibtex"><pre><code>@inproceedings{zheng2026protein,
   title = {From Protein Language Models to Biological Discovery: A Critical Survey of Evidence and Evaluation},
   author = {Zheng, Hua and Huang, Feihan and Wen, Cheng and Sadiq, Muhammad and Mahmud, Mohammad Sultan and Sadatdiynov, Kuanishbay and Aldhahri, Eman},
   booktitle = {2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM) Workshops},
@@ -70,8 +73,19 @@
   pages = {9440--9447},
   publisher = {IEEE},
   url = {https://www3.cs.stonybrook.edu/~bibm2026/documents/Workshops/ws37/papers/S39213.pdf}
-}</code></pre>
-        </details>
+}</code></pre></div>
+<script>
+const controls = document.querySelectorAll('.paper-links button');
+for (const button of controls) {
+  button.addEventListener('click', () => {
+    for (const control of controls) {
+      const open = control === button && control.getAttribute('aria-expanded') === 'false';
+      control.setAttribute('aria-expanded', String(open));
+      document.getElementById(control.getAttribute('aria-controls')).hidden = !open;
+    }
+  });
+}
+</script>
 </section>
 <section id="education">
 <h2>Education</h2>
